@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laxmi Priya | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #2b50c7;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem 1rem;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    nav {
+      background: #1f3b91;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .hire-btn {
+      background: #fff;
+      color: #2b50c7;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 1rem;
+      transition: 0.3s ease;
+    }
+
+    .hire-btn:hover {
+      background: #1f3b91;
+      color: #fff;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #2b50c7;
+      font-size: 2rem;
+    }
+
+    .about {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .about img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      object-fit: cover;
+    }
+
+    .skills ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+      gap: 1rem;
+    }
+
+    .skills li {
+      background: #2b50c7;
+      color: #fff;
+      padding: 0.7rem 1.2rem;
+      border-radius: 20px;
+    }
+
+    .education {
+      background-color: #fff;
+      padding: 3rem 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 2rem;
+    }
+
+    .edu-item {
+      background-color: #f3f6ff;
+      padding: 1.5rem;
+      border-left: 5px solid #2b50c7;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+
+    .edu-item h3 {
+      margin-bottom: 0.5rem;
+      color: #222;
+    }
+
+    .edu-item p {
+      margin: 0.3rem 0;
+      color: #555;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .certificates {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 2rem;
+      text-align: left; 
+    }
+
+    .certificate {
+      margin-bottom: 1.5rem;
+    }
+
+    .certificate h3 {
+      color: #2b50c7;
+      margin-bottom: 0.3rem;
+    }
+
+    .certificate p {
+      color: #555;
+    }
+
+    .contact p {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      background-color: #2b50c7;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hello, I'm Laxmi Priya</h1>
+    <p>| Passionate Web Developer |</p>
+    <button class="hire-btn" onclick="scrollToSection('contact')">Hire Me</button>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <img src="./lp.jpg" alt="Profile Photo">
+    <p>Hello! I’m a final-year B.Tech student with a strong passion for front-end web development. I’m enthusiastic about learning new technologies and continuously improving my skills to build meaningful, real-world solutions. I enjoy transforming creative ideas into visually appealing, functional designs that deliver a smooth and impactful user experience.</p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>SQL</li>
+    </ul>
+  </section>
+
+  <section class="education" id="education">
+    <h2>Education</h2>
+    <div class="edu-item">
+      <h3>Bachelor of Technology in Information Technology</h3>
+      <p><strong>Vijaya Institute of Technology for Women</strong> — 2022–2026</p>
+      <p>CGPA: 8.48 / 10</p>
+    </div>
+
+    <div class="edu-item">
+      <h3>Intermediate (MPC)</h3>
+      <p><strong>SR Junior College</strong> — 2020–2022</p>
+      <p>Percentage: 96.8%</p>
+    </div>
+
+    <div class="edu-item">
+      <h3>Secondary School Certificate (SSC)</h3>
+      <p><strong>Little Flower (E.M) High School</strong> — 2019–2020</p>
+      <p>CGPA: 10 / 10</p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website to showcase my skills and projects.</p>
+    </div>
+    <div class="project">
+      <h3>Object Detection</h3>
+      <p>Developed an AI-based Object Detection system that identifies and classifies objects in real-time using deep learning models.</p>
+    </div>
+  </section>
+
+  <section class="certificates" id="certifications">
+    <h2>Certifications</h2>
+    <div class="certificate">
+      <h3>Programming in Java</h3>
+      <p><strong>NPTEL</strong></p>
+    </div>
+    <div class="certificate">
+      <h3>Python Intermediate, Introduction to HTML</h3>
+      <p><strong>Sololearn</strong></p>
+    </div>
+    <div class="certificate">
+      <h3>Basics of Python</h3>
+      <p><strong>Infosys Springboard</strong></p>
+    </div>
+    <div class="certificate">
+      <h3>Communication, Presentation, Soft Skills, Business Etiquette, Telephone Etiquette, IT Fundamentals, Resume Writing, Interview Skills</h3>
+      <p><strong>TCS ION Career Edge</strong></p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: viriginenilaxmi@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Laxmi Priya Virigineni | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function scrollToSection(sectionId) {
+      document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
